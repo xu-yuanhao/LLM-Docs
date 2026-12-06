@@ -1,56 +1,56 @@
 {
   "grok": {
-    "lastCrawl": 1796551025.287033,
-    "lastCrawlTime": "2026-12-06T09:57:05.287033",
+    "lastCrawl": 1796593084.922936,
+    "lastCrawlTime": "2026-12-06T21:38:04.922936",
     "success": true,
     "error": null,
     "auto": true,
-    "duration": 0.11,
+    "duration": 0.08,
     "docCount": 443
   },
   "megallm": {
-    "lastCrawl": 1796551025.413607,
-    "lastCrawlTime": "2026-12-06T09:57:05.413607",
+    "lastCrawl": 1796593085.007157,
+    "lastCrawlTime": "2026-12-06T21:38:05.007157",
     "success": true,
     "error": null,
     "auto": true,
-    "duration": 0.11,
+    "duration": 0.07,
     "docCount": 443
   },
   "minimax": {
-    "lastCrawl": 1796551025.538691,
-    "lastCrawlTime": "2026-12-06T09:57:05.538691",
+    "lastCrawl": 1796593085.081057,
+    "lastCrawlTime": "2026-12-06T21:38:05.081057",
     "success": true,
     "error": null,
     "auto": true,
-    "duration": 8.14,
+    "duration": 8.09,
     "docCount": 443
   },
   "zhipu": {
-    "lastCrawl": 1796551033.695011,
-    "lastCrawlTime": "2026-12-06T09:57:13.695011",
+    "lastCrawl": 1796593093.178363,
+    "lastCrawlTime": "2026-12-06T21:38:13.178363",
     "success": true,
     "error": null,
     "auto": true,
-    "duration": 4.14,
+    "duration": 4.08,
     "docCount": 443
   },
   "claude": {
-    "lastCrawl": 1796551037.843086,
-    "lastCrawlTime": "2026-12-06T09:57:17.843086",
+    "lastCrawl": 1796593097.265888,
+    "lastCrawlTime": "2026-12-06T21:38:17.265888",
     "success": true,
     "error": null,
     "auto": true,
-    "duration": 205.81,
+    "duration": 204.93,
     "docCount": 443
   },
   "gemini": {
-    "lastCrawl": 1796551243.678565,
-    "lastCrawlTime": "2026-12-06T10:00:43.678565",
+    "lastCrawl": 1796593302.207337,
+    "lastCrawlTime": "2026-12-06T21:41:42.207337",
     "success": true,
     "error": null,
     "auto": true,
-    "duration": 21.24,
+    "duration": 21.14,
     "docCount": 443
   }
 }
